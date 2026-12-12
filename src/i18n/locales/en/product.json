@@ -1,0 +1,15 @@
+{
+  "breadcrumb": { "products": "Products" },
+  "thumbnailList": "Choose a product image",
+  "imageLabel": "ILLUSTRATION",
+  "imageAlt": "{{name}} - illustration {{number}}",
+  "imageDisclaimer": "Illustrations show a product type and layout. The actual sample is confirmed to your requirements.",
+  "thumbnail": "View illustration {{number}}",
+  "summary": { "category": "Category", "material": "Material", "configuration": "Configuration", "bySample": "Confirmed from sample or drawing", "quote": "REQUEST A QUOTE", "detail": "VIEW DETAILS", "quickContact": "Need quick advice?", "contactLink": "Contact KDH Pack" },
+  "description": { "eyebrow": "PRODUCT INFORMATION", "title": "PRODUCT DESCRIPTION", "configurationTitle": "Configuration details", "technicalNote": "Technical details are confirmed during consultation." },
+  "features": { "eyebrow": "MADE TO YOUR REQUIREMENTS", "title": "FEATURES & BENEFITS", "description": "These points outline how KDH Pack works with you to define a suitable solution for each order.", "titles": ["Designed from a sample", "Clear configuration review", "Sample review before ordering"] },
+  "applications": { "eyebrow": "POTENTIAL APPLICATIONS", "title": "PACKAGING FOR YOUR PRODUCTS", "description": "Applications should be confirmed based on each product and its packaging process." },
+  "related": { "eyebrow": "SAME CATEGORY", "title": "RELATED PRODUCTS", "viewCategory": "VIEW CATEGORY" },
+  "cta": { "eyebrow": "KDH PACK · BUILT TO PROTECT", "title": "Looking for a packaging solution for your product?", "description": "Share a sample, drawing, or packaging details for a consultation.", "button": "TALK TO OUR TEAM" },
+  "notFound": { "eyebrow": "PRODUCTS", "title": "Product not found", "description": "Return to the catalog to choose another product.", "button": "VIEW PRODUCTS" }
+}

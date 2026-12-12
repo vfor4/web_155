@@ -1,0 +1,15 @@
+{
+  "breadcrumb": { "products": "Sản phẩm" },
+  "thumbnailList": "Chọn hình ảnh sản phẩm",
+  "imageLabel": "HÌNH MINH HỌA",
+  "imageAlt": "{{name}} - hình minh họa {{number}}",
+  "imageDisclaimer": "Hình ảnh minh họa cho bố cục và loại sản phẩm. Mẫu thực tế được xác nhận theo yêu cầu.",
+  "thumbnail": "Xem hình minh họa {{number}}",
+  "summary": { "category": "Danh mục", "material": "Vật liệu", "configuration": "Quy cách", "bySample": "Xác nhận theo mẫu / bản vẽ", "quote": "YÊU CẦU BÁO GIÁ", "detail": "XEM CHI TIẾT", "quickContact": "Cần tư vấn nhanh?", "contactLink": "Liên hệ KDH Pack" },
+  "description": { "eyebrow": "THÔNG TIN SẢN PHẨM", "title": "MÔ TẢ SẢN PHẨM", "configurationTitle": "Thông tin quy cách", "technicalNote": "Chi tiết kỹ thuật được xác nhận trong quá trình tư vấn." },
+  "features": { "eyebrow": "THIẾT KẾ THEO NHU CẦU", "title": "ĐẶC ĐIỂM VÀ LỢI ÍCH", "description": "Các điểm dưới đây mô tả cách KDH Pack phối hợp để xác định giải pháp phù hợp cho đơn hàng.", "titles": ["Thiết kế theo mẫu", "Trao đổi rõ quy cách", "Thử mẫu trước khi đặt"] },
+  "applications": { "eyebrow": "ỨNG DỤNG THAM KHẢO", "title": "ĐÓNG GÓI THEO TỪNG SẢN PHẨM", "description": "Phạm vi sử dụng cần được xác nhận theo đặc tính và cách đóng gói của từng mặt hàng." },
+  "related": { "eyebrow": "CÙNG DANH MỤC", "title": "SẢN PHẨM LIÊN QUAN", "viewCategory": "XEM DANH MỤC" },
+  "cta": { "eyebrow": "KDH PACK · BUILT TO PROTECT", "title": "Đang tìm giải pháp phù hợp cho sản phẩm của bạn?", "description": "Gửi mẫu, bản vẽ hoặc thông tin đóng gói để đội ngũ KDH Pack tư vấn.", "button": "NHẬN TƯ VẤN" },
+  "notFound": { "eyebrow": "SẢN PHẨM", "title": "Không tìm thấy sản phẩm", "description": "Vui lòng quay lại danh mục để chọn sản phẩm khác.", "button": "XEM SẢN PHẨM" }
+}

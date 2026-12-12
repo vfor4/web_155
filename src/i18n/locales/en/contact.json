@@ -1,0 +1,3 @@
+{
+  "form": { "company": "Company", "companyPlaceholder": "Company name", "person": "Contact person", "personPlaceholder": "Full name", "phone": "Phone / WhatsApp", "phonePlaceholder": "+84 9xx xxx xxx", "product": "Product and quantity", "productPlaceholder": "e.g. EPE tray, 500 units/month", "message": "How can we help?", "messagePlaceholder": "Tell us about the product you need to package...", "submit": "SEND REQUEST", "successButton": "REQUEST SENT", "success": "Thank you. The KDH Pack team will be in touch soon.", "errors": { "required": "Please complete all required fields.", "phone": "Please enter a valid phone number." } }
+}

@@ -1,0 +1,14 @@
+{
+  "tagline": "BẢO VỆ TRÊN MỌI HÀNH TRÌNH · KHAY XỐP ĐỊNH HÌNH & BẢO VỆ HÀNG HÓA",
+  "documentTitle": "KDH Pack | Giải pháp đóng gói cho nhà máy",
+  "metaDescription": "KDH Pack cung cấp khay xốp định hình và vật tư bảo vệ hàng hóa cho nhà máy.",
+  "phone": "[SỐ HOTLINE]",
+  "email": "[EMAIL]",
+  "language": { "label": "Ngôn ngữ", "vi": "VI", "en": "EN", "switchTo": "Chuyển ngôn ngữ sang {{language}}" },
+  "nav": { "home": "Trang chủ", "products": "Sản phẩm", "about": "Giới thiệu", "solutions": "Giải pháp ngành", "knowledge": "Kiến thức", "contact": "Liên hệ", "search": "Tìm kiếm", "openMenu": "Mở menu", "closeMenu": "Đóng menu" },
+  "breadcrumbLabel": "Điều hướng đường dẫn",
+  "brandHome": "KDH Pack trang chủ",
+  "footer": { "company": "Công ty TNHH Khoa Đông Hải", "description": "Giải pháp đóng gói cho nhà máy", "office": "VĂN PHÒNG", "warehouse": "KHO HÀNG", "officeAddress": "[ĐỊA CHỈ VĂN PHÒNG]", "warehouseAddress": "[ĐỊA CHỈ KHO]", "city": "TP. Hồ Chí Minh", "province": "Bình Dương", "contact": "LIÊN HỆ", "hotline": "Hotline", "zalo": "Zalo", "built": "Bảo vệ trên mọi hành trình.", "tax": "MST [MÃ SỐ THUẾ]" },
+  "contactQuick": "LIÊN HỆ",
+  "notFound": { "eyebrow": "KDH PACK", "title": "Không tìm thấy nội dung", "description": "Đường dẫn có thể đã thay đổi hoặc nội dung chưa có trong danh mục.", "home": "VỀ TRANG CHỦ" }
+}

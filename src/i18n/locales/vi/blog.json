@@ -1,0 +1,18 @@
+{
+  "breadcrumb": "Kiến thức",
+  "readingTime": "{{count}} phút đọc",
+  "author": "KDH PACK · KIẾN THỨC ĐÓNG GÓI",
+  "toc": "TRONG BÀI VIẾT",
+  "topics": "CHỦ ĐỀ",
+  "share": "CHIA SẺ",
+  "copyLink": "SAO CHÉP LIÊN KẾT",
+  "copied": "ĐÃ SAO CHÉP",
+  "copyStatus": "Đã sao chép liên kết bài viết.",
+  "copyFailed": "Không thể sao chép tự động. Hãy sao chép liên kết từ thanh địa chỉ.",
+  "emailShare": "EMAIL",
+  "emailLabel": "Chia sẻ bài viết qua email",
+  "back": "QUAY LẠI BÀI VIẾT",
+  "related": { "eyebrow": "ĐỌC TIẾP", "title": "BÀI VIẾT LIÊN QUAN", "all": "TẤT CẢ BÀI VIẾT", "index": "{{number}} / KIẾN THỨC KDH", "read": "ĐỌC BÀI VIẾT" },
+  "cta": { "eyebrow": "KDH PACK · BUILT TO PROTECT", "title": "CẦN TƯ VẤN GIẢI PHÁP ĐÓNG GÓI?", "description": "Gửi mẫu, bản vẽ hoặc thông tin đóng gói để KDH Pack trao đổi cùng bạn.", "button": "YÊU CẦU TƯ VẤN" },
+  "notFound": { "eyebrow": "KIẾN THỨC KDH", "title": "Không tìm thấy bài viết", "description": "Bài viết có thể đã được chuyển hoặc chưa có trong danh mục.", "button": "XEM BÀI VIẾT" }
+}

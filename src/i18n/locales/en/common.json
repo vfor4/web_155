@@ -1,0 +1,14 @@
+{
+  "tagline": "BUILT TO PROTECT · CUSTOM FOAM TRAYS & CARGO PROTECTION",
+  "documentTitle": "KDH Pack | Packaging Solutions for Manufacturers",
+  "metaDescription": "KDH Pack supplies custom foam trays and cargo protection materials for manufacturers.",
+  "phone": "[HOTLINE]",
+  "email": "[EMAIL]",
+  "language": { "label": "Language", "vi": "VI", "en": "EN", "switchTo": "Switch language to {{language}}" },
+  "nav": { "home": "Home", "products": "Products", "about": "About us", "solutions": "Industry solutions", "knowledge": "Insights", "contact": "Contact", "search": "Search", "openMenu": "Open menu", "closeMenu": "Close menu" },
+  "breadcrumbLabel": "Breadcrumb",
+  "brandHome": "KDH Pack home",
+  "footer": { "company": "Khoa Dong Hai Co., Ltd.", "description": "Packaging solutions for manufacturers", "office": "OFFICE", "warehouse": "WAREHOUSE", "officeAddress": "[OFFICE ADDRESS]", "warehouseAddress": "[WAREHOUSE ADDRESS]", "city": "Ho Chi Minh City", "province": "Binh Duong", "contact": "CONTACT", "hotline": "Phone", "zalo": "Zalo", "built": "Built to protect.", "tax": "Tax ID [TAX ID]" },
+  "contactQuick": "CONTACT",
+  "notFound": { "eyebrow": "KDH PACK", "title": "Page not found", "description": "This link may have changed, or the content is not in the catalog.", "home": "BACK TO HOME" }
+}

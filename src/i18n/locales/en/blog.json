@@ -1,0 +1,18 @@
+{
+  "breadcrumb": "Insights",
+  "readingTime": "{{count}} min read",
+  "author": "KDH PACK · PACKAGING INSIGHTS",
+  "toc": "IN THIS ARTICLE",
+  "topics": "TOPICS",
+  "share": "SHARE",
+  "copyLink": "COPY ARTICLE LINK",
+  "copied": "COPIED",
+  "copyStatus": "Article link copied.",
+  "copyFailed": "Could not copy automatically. Copy the link from your address bar.",
+  "emailShare": "EMAIL",
+  "emailLabel": "Share article by email",
+  "back": "BACK TO ARTICLES",
+  "related": { "eyebrow": "KEEP READING", "title": "RELATED ARTICLES", "all": "ALL ARTICLES", "index": "{{number}} / KDH INSIGHTS", "read": "READ ARTICLE" },
+  "cta": { "eyebrow": "KDH PACK · BUILT TO PROTECT", "title": "NEED PACKAGING ADVICE?", "description": "Share a sample, drawing, or packaging details with the KDH Pack team.", "button": "REQUEST A CONSULTATION" },
+  "notFound": { "eyebrow": "KDH INSIGHTS", "title": "Article not found", "description": "This article may have moved or is not in the catalog.", "button": "VIEW ARTICLES" }
+}

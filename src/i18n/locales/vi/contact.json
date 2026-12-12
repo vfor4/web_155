@@ -1,0 +1,3 @@
+{
+  "form": { "company": "Công ty", "companyPlaceholder": "Tên công ty", "person": "Người liên hệ", "personPlaceholder": "Họ và tên", "phone": "Số điện thoại / Zalo", "phonePlaceholder": "09xx xxx xxx", "product": "Sản phẩm, số lượng", "productPlaceholder": "VD: Khay EPE, 500 cái/tháng", "message": "Nội dung yêu cầu", "messagePlaceholder": "Chia sẻ thêm về sản phẩm cần đóng gói...", "submit": "GỬI YÊU CẦU", "successButton": "ĐÃ GỬI YÊU CẦU", "success": "Cảm ơn bạn. Đội ngũ KDH Pack sẽ sớm liên hệ tư vấn.", "errors": { "required": "Vui lòng điền đầy đủ các trường bắt buộc.", "phone": "Vui lòng nhập số điện thoại hợp lệ." } }
+}
