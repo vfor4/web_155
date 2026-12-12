@@ -9,6 +9,7 @@ import { ProductDetailPage } from './pages/ProductDetailPage'
 import { ArticleDetailPage } from './pages/ArticleDetailPage'
 import { SiteHeader } from './components/SiteHeader'
 import { SiteFooter } from './components/SiteFooter'
+import { FloatingContact } from './components/FloatingContact'
 
 const heroImages = [
   '/images/hero-warehouse.svg',
@@ -109,6 +110,5 @@ function RouteScrollManager() {
 }
 
 export default function App() {
-  const { t } = useTranslation('common')
-  return <><RouteScrollManager/><SiteHeader/><Routes><Route path="/" element={<HomePage/>}/><Route path="/san-pham/:slug" element={<ProductDetailPage/>}/><Route path="/kien-thuc/:slug" element={<ArticleDetailPage/>}/><Route path="*" element={<NotFound/>}/></Routes><SiteFooter/><a className="floating-contact" href="/#quote" aria-label={t('contactQuick')}><Phone size={19}/><span>{t('contactQuick')}</span></a></>
+  return <><RouteScrollManager/><SiteHeader/><Routes><Route path="/" element={<HomePage/>}/><Route path="/san-pham/:slug" element={<ProductDetailPage/>}/><Route path="/kien-thuc/:slug" element={<ArticleDetailPage/>}/><Route path="*" element={<NotFound/>}/></Routes><SiteFooter/><FloatingContact/></>
 }

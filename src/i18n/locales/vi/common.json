@@ -10,5 +10,6 @@
   "brandHome": "KDH Pack trang chủ",
   "footer": { "company": "Công ty TNHH Khoa Đông Hải", "description": "Giải pháp đóng gói cho nhà máy", "office": "VĂN PHÒNG", "warehouse": "KHO HÀNG", "officeAddress": "[ĐỊA CHỈ VĂN PHÒNG]", "warehouseAddress": "[ĐỊA CHỈ KHO]", "city": "TP. Hồ Chí Minh", "province": "Bình Dương", "contact": "LIÊN HỆ", "hotline": "Hotline", "zalo": "Zalo", "built": "Bảo vệ trên mọi hành trình.", "tax": "MST [MÃ SỐ THUẾ]" },
   "contactQuick": "LIÊN HỆ",
+  "floatingContact": { "navLabel": "Liên hệ nhanh", "phone": "LIÊN HỆ", "facebook": "Facebook", "zalo": "Zalo" },
   "notFound": { "eyebrow": "KDH PACK", "title": "Không tìm thấy nội dung", "description": "Đường dẫn có thể đã thay đổi hoặc nội dung chưa có trong danh mục.", "home": "VỀ TRANG CHỦ" }
 }
