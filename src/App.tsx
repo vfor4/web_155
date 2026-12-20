@@ -3,6 +3,7 @@ import { Link, Route, Routes, useLocation } from 'react-router-dom'
 import { ArrowRight, Check, ChevronLeft, ChevronRight, Factory, Box, PackageCheck, Phone } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { localized } from './i18n/localized'
+import { publicAsset } from './config/publicAsset'
 import { productGroups } from './data/homepage'
 import { featuredArticles } from './data/articles'
 import { ProductDetailPage } from './pages/ProductDetailPage'
@@ -12,8 +13,8 @@ import { SiteFooter } from './components/SiteFooter'
 import { FloatingContact } from './components/FloatingContact'
 
 const heroImages = [
-  '/images/hero-warehouse.svg',
-  '/images/factory.svg',
+  publicAsset('/images/hero-warehouse.svg'),
+  publicAsset('/images/factory.svg'),
 ]
 
 function Hero() {
@@ -32,7 +33,7 @@ function SectionTitle({ kicker, title }: { kicker?: string; title: string }) {
 
 function About() {
   const { t } = useTranslation('home')
-  return <section className="about-section site-container" id="about"><div className="about-copy"><span className="eyebrow">{t('about.eyebrow')}</span><h2>{t('about.title')}</h2><p>{t('about.description')}</p><ul>{(t('about.benefits', { returnObjects: true }) as string[]).map(item => <li key={item}><Check size={15}/>{item}</li>)}</ul><a className="button button-blue" href="#quote">{t('about.cta')} <ArrowRight size={15}/></a></div><div className="about-visual"><img src="/images/factory.svg" alt={t('about.imageAlt')}/><div className="visual-caption"><Factory size={16}/> {t('about.imageCaption')}</div></div></section>
+  return <section className="about-section site-container" id="about"><div className="about-copy"><span className="eyebrow">{t('about.eyebrow')}</span><h2>{t('about.title')}</h2><p>{t('about.description')}</p><ul>{(t('about.benefits', { returnObjects: true }) as string[]).map(item => <li key={item}><Check size={15}/>{item}</li>)}</ul><a className="button button-blue" href="#quote">{t('about.cta')} <ArrowRight size={15}/></a></div><div className="about-visual"><img src={publicAsset('/images/factory.svg')} alt={t('about.imageAlt')}/><div className="visual-caption"><Factory size={16}/> {t('about.imageCaption')}</div></div></section>
 }
 
 function Services() {
@@ -45,7 +46,7 @@ function Services() {
 function ProductSections() {
   const { t, i18n } = useTranslation('home')
   return <section id="products" className="products-wrap"><div className="site-container"><div className="products-heading"><SectionTitle title={t('products.title')}/><div className="product-tabs">{productGroups.map(g => <a href={`#${g.id}`} key={g.id}>{localized(g.name, i18n.language)}</a>)}</div></div>
-    {productGroups.map(group => <section className="product-group" id={group.id} key={group.id}><div className="group-header"><span className="group-number">{group.number}</span><div className="group-heading"><h3>{localized(group.name, i18n.language)}</h3><p>{localized(group.description, i18n.language)}</p></div><Link to={`/#${group.id}`} className="text-link see-all">{t('products.seeAll')} <ArrowRight size={14}/></Link></div><div className="product-grid">{group.items.map((item, i) => { const name = localized(item.name, i18n.language); return <Link to={`/san-pham/${item.slug}`} className="product-card" key={item.slug}><div className="product-image"><img src={item.image} alt={name} loading="lazy"/><span>{t('products.imageNumber', { number: String(i + 1).padStart(2, '0') })}</span></div><div className="product-info"><h4>{name}</h4><span className="text-link">{t('products.detail')} <ArrowRight size={12}/></span></div></Link> })}</div></section>)}
+    {productGroups.map(group => <section className="product-group" id={group.id} key={group.id}><div className="group-header"><span className="group-number">{group.number}</span><div className="group-heading"><h3>{localized(group.name, i18n.language)}</h3><p>{localized(group.description, i18n.language)}</p></div><Link to={`/#${group.id}`} className="text-link see-all">{t('products.seeAll')} <ArrowRight size={14}/></Link></div><div className="product-grid">{group.items.map((item, i) => { const name = localized(item.name, i18n.language); return <Link to={`/san-pham/${item.slug}`} className="product-card" key={item.slug}><div className="product-image"><img src={publicAsset(item.image)} alt={name} loading="lazy"/><span>{t('products.imageNumber', { number: String(i + 1).padStart(2, '0') })}</span></div><div className="product-info"><h4>{name}</h4><span className="text-link">{t('products.detail')} <ArrowRight size={12}/></span></div></Link> })}</div></section>)}
   </div></section>
 }
 
@@ -57,7 +58,7 @@ function Process() {
 
 function Articles() {
   const { t, i18n } = useTranslation('home')
-  return <section id="articles" className="articles-section site-container"><SectionTitle kicker={t('articles.eyebrow')} title={t('articles.title')}/><div className="article-grid">{featuredArticles.map((article, i) => <Link className="article-card" to={`/kien-thuc/${article.slug}`} key={article.slug}><div className="article-image"><img src={article.image} alt={localized(article.imageAlt, i18n.language)} loading="lazy"/><span>{localized(article.category, i18n.language)}</span></div><div className="article-copy"><span className="article-index">{t('articles.index', { number: `0${i + 1}` })}</span><h3>{localized(article.title, i18n.language)}</h3><p>{localized(article.excerpt, i18n.language)}</p><span className="text-link">{t('articles.read')} <ArrowRight size={13}/></span></div></Link>)}</div></section>
+  return <section id="articles" className="articles-section site-container"><SectionTitle kicker={t('articles.eyebrow')} title={t('articles.title')}/><div className="article-grid">{featuredArticles.map((article, i) => <Link className="article-card" to={`/kien-thuc/${article.slug}`} key={article.slug}><div className="article-image"><img src={publicAsset(article.image)} alt={localized(article.imageAlt, i18n.language)} loading="lazy"/><span>{localized(article.category, i18n.language)}</span></div><div className="article-copy"><span className="article-index">{t('articles.index', { number: `0${i + 1}` })}</span><h3>{localized(article.title, i18n.language)}</h3><p>{localized(article.excerpt, i18n.language)}</p><span className="text-link">{t('articles.read')} <ArrowRight size={13}/></span></div></Link>)}</div></section>
 }
 
 function QuoteForm() {
