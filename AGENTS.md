@@ -2,19 +2,21 @@
 
 ## Project Structure & Module Organization
 
-The project is a React + TypeScript + Vite static frontend. Application code is in `src/`, with mock content in `src/data/`; static assets belong in `public/`.
+The project contains a React + TypeScript + Vite frontend in the repository root and a Java + Spring Boot backend in `backend/`. Frontend mock content is in `src/data/`; static assets belong in `public/`. Backend code uses the `com.kdhpack.backend` package root and Maven layout (`backend/src/main/java`, `backend/src/main/resources`, `backend/src/test/java`).
 
 ## Build, Test, and Development Commands
 
-Install dependencies with `npm install`. Run the local site with `npm run dev`, create a production build with `npm run build`, and preview it with `npm run preview`. No test framework is configured.
+Frontend: install dependencies with `npm install`; run `npm run dev`, build with `npm run build`, preview with `npm run preview`. Frontend has no test framework configured.
+
+Backend: from `backend/`, run `docker compose up -d postgres`, source a local copy of `.env.example`, then use `mvn spring-boot:run`; run backend checks with `mvn test` and `mvn verify`. Requires Java 21 and Maven. Backend tests use H2; local development uses PostgreSQL.
 
 ## Coding Style & Naming Conventions
 
-Use TypeScript and React function components. Keep mock content separate from presentation, use descriptive component and data names, and follow the existing two-space indentation. Tailwind CSS is available alongside `src/styles.css` for the design system.
+Frontend uses TypeScript/React function components and two-space indentation; keep mock content separate from presentation. Backend uses layered feature packages (controller/service/repository/entity/DTO/mapper/config), constructor injection, DTO validation and Flyway migrations; keep business logic out of controllers and never edit applied migration files. Tailwind CSS is available alongside `src/styles.css` for the frontend design system.
 
 ## Testing Guidelines
 
-There is no test framework or test suite configured yet.
+No frontend test framework is configured. Backend uses JUnit 5/Spring Boot Test with test sources under `backend/src/test/java`; run `mvn test` from `backend/`.
 
 ## Commit & Pull Request Guidelines
 
